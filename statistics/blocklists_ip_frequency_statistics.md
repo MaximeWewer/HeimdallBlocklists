@@ -1,12 +1,12 @@
 # IP presence frequency in blocklists
 | Malicious IP | Number of IPs | % |
 |----|----|----|
-| Present in 2 blocklists | 677191 | 66.66% |
-| Present in 3 blocklists | 161243 | 15.87% |
-| Present in 4 blocklists | 54173 | 5.33% |
-| Present in 5 blocklists | 32004 | 3.15% |
-| Present in 6 blocklists | 25077 | 2.47% |
-| Present in 7 blocklists | 26568 | 2.62% |
-| Present in 8 blocklists | 30940 | 3.05% |
-| Present in 9 blocklists | 7028 | 0.69% |
-| Present in 10 blocklists | 1740 | 0.17% |
+| Present in 2 blocklists | 681755 | 66.80% |
+| Present in 3 blocklists | 161663 | 15.84% |
+| Present in 4 blocklists | 53827 | 5.27% |
+| Present in 5 blocklists | 32028 | 3.14% |
+| Present in 6 blocklists | 24824 | 2.43% |
+| Present in 7 blocklists | 26564 | 2.60% |
+| Present in 8 blocklists | 31185 | 3.06% |
+| Present in 9 blocklists | 7056 | 0.69% |
+| Present in 10 blocklists | 1705 | 0.17% |
