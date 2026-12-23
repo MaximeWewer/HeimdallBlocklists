@@ -1,103 +1,103 @@
 # Top 100 AS Distribution
 | AS | Count | Percentage |
 |----|----|----|
-| Google LLC | 11592 | 10.07% |
-| DigitalOcean, LLC | 10119 | 8.79% |
-| Alibaba (US) Technology Co., Ltd. | 3139 | 2.73% |
-| Microsoft Corporation | 2869 | 2.49% |
-| Leaseweb USA, Inc. | 2837 | 2.46% |
-| Amazon.com, Inc. | 2534 | 2.20% |
-| Chinanet | 2278 | 1.98% |
-| JSC ER-Telecom Holding | 2204 | 1.91% |
-| Hydra Communications Ltd | 2189 | 1.90% |
-| CHINA UNICOM China169 Backbone | 1882 | 1.63% |
-| Korea Telecom | 1598 | 1.39% |
-| Akamai Connected Cloud | 1513 | 1.31% |
-| UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | 1441 | 1.25% |
-| Tencent Building, Kejizhongyi Avenue | 1352 | 1.17% |
-| Shenzhen Tencent Computer Systems Company Limited | 1197 | 1.04% |
-| Cyber Internet Services (Pvt) Ltd. | 1127 | 0.98% |
-| Alpha Strike Labs GmbH | 974 | 0.85% |
-| Cox Communications Inc. | 972 | 0.84% |
-| Driftnet Ltd | 937 | 0.81% |
-| OVH SAS | 874 | 0.76% |
-| Oracle Corporation | 869 | 0.75% |
-| Uzbektelekom Joint Stock Company | 858 | 0.75% |
-| F.n.s. Holdings Limited | 839 | 0.73% |
-| Datacamp Limited | 811 | 0.70% |
-| Cisco Webex LLC | 768 | 0.67% |
-| Hangzhou Alibaba Advertising Co.,Ltd. | 758 | 0.66% |
-| GSL Networks Pty LTD | 733 | 0.64% |
-| Hurricane Electric LLC | 703 | 0.61% |
-| Contabo GmbH | 640 | 0.56% |
-| Comcast Cable Communications, LLC | 600 | 0.52% |
-| China Mobile Communications Group Co., Ltd. | 597 | 0.52% |
-| Cloudflare, Inc. | 575 | 0.50% |
-| Petersburg Internet Network ltd. | 527 | 0.46% |
-| Beamspeed LLC | 513 | 0.45% |
-| UNINET | 441 | 0.38% |
-| M247 Europe SRL | 401 | 0.35% |
-| Charter Communications Inc | 401 | 0.35% |
-| IDDQD-AS | 398 | 0.35% |
-| Office Limited | 386 | 0.34% |
-| SION S.A | 368 | 0.32% |
-| Hetzner Online GmbH | 368 | 0.32% |
-| HostPapa | 360 | 0.31% |
-| Rostelecom | 360 | 0.31% |
-| DiGi Telecommunications Sdn. Bhd. | 343 | 0.30% |
-| China Telecom (Group) | 330 | 0.29% |
-| National Internet Backbone | 329 | 0.29% |
-| Turk Telekom | 328 | 0.28% |
-| Express Technologies Ltd | 323 | 0.28% |
-| TechTies Inc. | 320 | 0.28% |
-| Data Communication Business Group | 304 | 0.26% |
-| Zenlayer Inc | 302 | 0.26% |
-| ONYPHE SAS | 301 | 0.26% |
-| TELEFONICA BRASIL S.A | 300 | 0.26% |
-| Telecom Argentina S.A. | 296 | 0.26% |
-| Bharti Airtel Ltd., Telemedia Services | 284 | 0.25% |
-| Viettel Group | 279 | 0.24% |
-| China Mobile communications corporation | 276 | 0.24% |
-| Telecentro S.A. | 274 | 0.24% |
-| Kyivstar PJSC | 270 | 0.23% |
-| AT&T Enterprises, LLC | 268 | 0.23% |
-| Banatsync Srl | 260 | 0.23% |
-| BHARTI Airtel Ltd. | 258 | 0.22% |
-| 4830.org e. V. | 256 | 0.22% |
-| IONOS SE | 251 | 0.22% |
-| PJSC MegaFon | 247 | 0.21% |
-| Beijing Volcano Engine Technology Co., Ltd. | 232 | 0.20% |
-| VNPT Corp | 227 | 0.20% |
-| Verizon Business | 226 | 0.20% |
-| Pfcloud UG (haftungsbeschrankt) | 220 | 0.19% |
-| SolidCore Hosting LTD | 219 | 0.19% |
-| VPS Dedicated LLC | 204 | 0.18% |
-| Space Exploration Technologies Corporation | 201 | 0.17% |
-| Sistemas Informaticos, S.A. | 198 | 0.17% |
-| Cyberzone S.A. | 193 | 0.17% |
-| The Shadowserver Foundation, Inc. | 191 | 0.17% |
-| Orange | 181 | 0.16% |
-| UFINET PANAMA S.A. | 174 | 0.15% |
-| China Telecom | 171 | 0.15% |
-| PT Telekomunikasi Indonesia | 170 | 0.15% |
-| Charter Communications LLC | 166 | 0.14% |
-| Unmanaged Ltd | 163 | 0.14% |
-| Techoff Srv Limited | 162 | 0.14% |
-| The Constant Company, LLC | 162 | 0.14% |
-| Blatant | 158 | 0.14% |
-| Scaleway SAS | 155 | 0.13% |
-| Scloud Pte Ltd | 153 | 0.13% |
-| TransitX Ltd | 152 | 0.13% |
-| Metis S.r.l. | 152 | 0.13% |
-| IP Volume inc | 149 | 0.13% |
-| SK Broadband Co Ltd | 147 | 0.13% |
-| TPG Telecom Limited | 146 | 0.13% |
-| JSC Ukrtelecom | 145 | 0.13% |
-| MEVSPACE sp. z o.o. | 143 | 0.12% |
-| CHINANET Guangdong province network | 142 | 0.12% |
-| Stiftung Erneuerbare Freiheit | 141 | 0.12% |
-| Pakistan Telecommunication Company Limited | 139 | 0.12% |
-| China Unicom Beijing Province Network | 136 | 0.12% |
-| Claro NXT Telecomunicacoes Ltda | 132 | 0.11% |
-| Pacifico Cable SPA. | 131 | 0.11% |
-| Dedik Services Limited | 130 | 0.11% |
+| DigitalOcean, LLC | 108954 | 10.33% |
+| Google LLC | 96620 | 9.16% |
+| Amazon.com, Inc. | 50003 | 4.74% |
+| Chinanet | 36264 | 3.44% |
+| CHINA UNICOM China169 Backbone | 35729 | 3.39% |
+| Microsoft Corporation | 22930 | 2.17% |
+| Alibaba (US) Technology Co., Ltd. | 19066 | 1.81% |
+| Rostelecom | 18857 | 1.79% |
+| Datacamp Limited | 15287 | 1.45% |
+| 3xK Tech GmbH | 14287 | 1.35% |
+| M247 Europe SRL | 10314 | 0.98% |
+| F.n.s. Holdings Limited | 9492 | 0.90% |
+| Pakistan Telecommunication Company Limited | 8894 | 0.84% |
+| Tencent Building, Kejizhongyi Avenue | 8816 | 0.84% |
+| Cyber Internet Services (Pvt) Ltd. | 8347 | 0.79% |
+| HostRoyale Technologies Pvt Ltd | 8210 | 0.78% |
+| OVH SAS | 7710 | 0.73% |
+| Akamai Connected Cloud | 7703 | 0.73% |
+| Comcast Cable Communications, LLC | 6877 | 0.65% |
+| China Mobile Communications Group Co., Ltd. | 6643 | 0.63% |
+| Contabo GmbH | 6410 | 0.61% |
+| Hangzhou Alibaba Advertising Co.,Ltd. | 6069 | 0.58% |
+| Bharti Airtel Ltd., Telemedia Services | 5960 | 0.57% |
+| tzulo, inc. | 5658 | 0.54% |
+| Korea Telecom | 5537 | 0.53% |
+| Hetzner Online GmbH | 5013 | 0.48% |
+| Telecentro S.A. | 4582 | 0.43% |
+| Shenzhen Tencent Computer Systems Company Limited | 4403 | 0.42% |
+| GSL Networks Pty LTD | 4380 | 0.42% |
+| China Mobile communications corporation | 4206 | 0.40% |
+| PureVoltage Hosting Inc. | 4030 | 0.38% |
+| UNINET | 4001 | 0.38% |
+| Turk Telekom | 3930 | 0.37% |
+| UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | 3889 | 0.37% |
+| Oracle Corporation | 3855 | 0.37% |
+| Charter Communications Inc | 3710 | 0.35% |
+| Iran Telecommunication Company PJS | 3699 | 0.35% |
+| Express Technologies Ltd | 3640 | 0.35% |
+| Data Communication Business Group | 3541 | 0.34% |
+| Hydra Communications Ltd | 3524 | 0.33% |
+| TELEFONICA BRASIL S.A | 3468 | 0.33% |
+| JSC ER-Telecom Holding | 3453 | 0.33% |
+| Verizon Business | 3410 | 0.32% |
+| Claro NXT Telecomunicacoes Ltda | 3275 | 0.31% |
+| 1&1 Versatel GmbH | 3201 | 0.30% |
+| Leaseweb USA, Inc. | 3157 | 0.30% |
+| Uzbektelekom Joint Stock Company | 3110 | 0.29% |
+| Space Exploration Technologies Corporation | 3101 | 0.29% |
+| Cox Communications Inc. | 2985 | 0.28% |
+| Byteplus Pte. Ltd. | 2939 | 0.28% |
+| Latitude.sh | 2899 | 0.27% |
+| SION S.A | 2883 | 0.27% |
+| Orange | 2693 | 0.26% |
+| Cloudflare, Inc. | 2681 | 0.25% |
+| Fast Servers (Pty) Ltd | 2599 | 0.25% |
+| Telecom Argentina S.A. | 2466 | 0.23% |
+| Clouvider Limited | 2427 | 0.23% |
+| Deutsche Telekom AG | 2340 | 0.22% |
+| IDDQD-AS | 2336 | 0.22% |
+| AT&T Enterprises, LLC | 2291 | 0.22% |
+| Limestone Networks, Inc. | 2255 | 0.21% |
+| PT Telekomunikasi Indonesia | 2191 | 0.21% |
+| Viettel Group | 2172 | 0.21% |
+| TELNET Ropczyce Sp. z o.o. | 2131 | 0.20% |
+| National Internet Backbone | 2123 | 0.20% |
+| VNPT Corp | 2112 | 0.20% |
+| TIM | 2049 | 0.19% |
+| Scaleway SAS | 2014 | 0.19% |
+| Zenlayer Inc | 1981 | 0.19% |
+| HUAWEI CLOUDS | 1932 | 0.18% |
+| HostPapa | 1928 | 0.18% |
+| Censys, Inc. | 1886 | 0.18% |
+| Reliance Jio Infocomm Limited | 1838 | 0.17% |
+| China Telecom (Group) | 1756 | 0.17% |
+| Hostinger Operations UAB | 1737 | 0.16% |
+| MTS PJSC | 1722 | 0.16% |
+| Vodafone GmbH | 1714 | 0.16% |
+| Binariang Berhad | 1704 | 0.16% |
+| Free SAS | 1646 | 0.16% |
+| China Unicom Beijing Province Network | 1643 | 0.16% |
+| The Constant Company, LLC | 1624 | 0.15% |
+| UFINET PANAMA S.A. | 1590 | 0.15% |
+| IONOS SE | 1546 | 0.15% |
+| TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V. | 1428 | 0.14% |
+| LLC Eksintech | 1423 | 0.13% |
+| Telefonica de Argentina | 1400 | 0.13% |
+| Societe Francaise Du Radiotelephone - SFR SA | 1396 | 0.13% |
+| JSC Ukrtelecom | 1313 | 0.12% |
+| Internet Measurement Research | 1311 | 0.12% |
+| Alpha Strike Labs GmbH | 1306 | 0.12% |
+| Megasurf Wireless Internet CC | 1301 | 0.12% |
+| OneCable Network LLC | 1248 | 0.12% |
+| Alex Largman | 1242 | 0.12% |
+| Charter Communications LLC | 1236 | 0.12% |
+| TM TECHNOLOGY SERVICES SDN. BHD. | 1192 | 0.11% |
+| Virgin Media | 1177 | 0.11% |
+| Frontier Communications of America, Inc. | 1175 | 0.11% |
+| Philippine Long Distance Telephone Company | 1169 | 0.11% |
+| Emirates Telecommunications Group Company (etisalat Group) Pjsc | 1148 | 0.11% |
+| TechTies Inc. | 1140 | 0.11% |
